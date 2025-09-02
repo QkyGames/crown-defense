@@ -1,0 +1,32 @@
+{
+    "c2dictionary": true,
+    "data": {
+        "Level1": 50,
+        "Level2": 75,
+        "Level3": 100,
+        "Level4": 150,
+        "Level5": 200,
+        "Level6": 225,
+        "Level7": 350,
+        "Level8": 500,
+        "Level9": 650,
+        "Level10": 800,
+        "Level11": 1000,
+        "Level12": 1100,
+        "Level13": 1200,
+        "Level14": 1500,
+        "Level15": 2000,
+        "Level16": 2500,
+        "Level17": 3250,
+        "Level18": 4000,
+        "Level19": 4500,
+        "Level20": 5250,
+        "Level21": 6000,
+        "Level22": 6500,
+        "Level23": 7000,
+        "Level24": 7250,
+        "Level25": 7500,
+        "Level26": 8000,
+        "Level27": 8500
+    }
+}
